@@ -1,0 +1,7 @@
+# Keep source documents and tooling out of the deployed site
+*.pptx
+*.pdf
+assets/img.zip
+.claude
+.env*
+.gitignore

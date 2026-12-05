@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M81.52 74.63 A40 40 0 1 1 81.52 25.37" fill="none" stroke="#9a96ab" stroke-width="1.6" stroke-dasharray="1.6 1.2"/>
+  <g fill="#44327F">
+    <rect x="78.52" y="22.37" width="6" height="6" rx="1" transform="rotate(45 81.52 25.37)"/>
+    <rect x="46.60" y="6.60" width="6.8" height="6.8" rx="1.2"/>
+    <rect x="16.36" y="21.29" width="6" height="6" rx="1" transform="rotate(45 19.36 24.29)"/>
+    <rect x="6.60" y="46.60" width="6.8" height="6.8" rx="1.2"/>
+    <rect x="16.36" y="72.71" width="6" height="6" rx="1" transform="rotate(45 19.36 75.71)"/>
+    <rect x="46.60" y="86.60" width="6.8" height="6.8" rx="1.2"/>
+    <rect x="78.52" y="71.63" width="6" height="6" rx="1" transform="rotate(45 81.52 74.63)"/>
+  </g>
+  <g fill="#DC1F3A">
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(68.78 14.68) rotate(28)"/>
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(31.22 14.68) rotate(-208)"/>
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(12.41 36.32) rotate(-70)"/>
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(12.41 63.68) rotate(70)"/>
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(31.22 85.32) rotate(208)"/>
+    <path d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(68.78 85.32) rotate(-28)"/>
+  </g>
+</svg>

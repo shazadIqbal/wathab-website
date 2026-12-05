@@ -1,0 +1,6 @@
+.vercel
+.env*
+.claude
+*.pptx
+*.pdf
+assets/img.zip

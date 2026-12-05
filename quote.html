@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Quote | Wathab Express</title>
+  <meta name="description" content="Get an instant shipping quote from Wathab Express and request a pickup for documents and parcels across the UAE, GCC, Sudan and worldwide.">
+  <meta name="theme-color" content="#1E1A3B">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="assets/js/i18n.js?v=1"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css?v=3" rel="stylesheet">
+  <link href="assets/css/shipping.css?v=5" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <!-- Brand mark sprite: colours come from CSS (.mk-ring / .mk-node / .mk-arrow) -->
+  <svg width="0" height="0" class="position-absolute" aria-hidden="true" focusable="false">
+    <symbol id="mark" viewBox="0 0 100 100">
+      <path class="mk-ring" d="M81.52 74.63 A40 40 0 1 1 81.52 25.37" fill="none" stroke-width="1.6" stroke-dasharray="1.6 1.2"/>
+      <rect class="mk-node" x="78.52" y="22.37" width="6" height="6" rx="1" transform="rotate(45 81.52 25.37)"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(68.78 14.68) rotate(28)"/>
+      <rect class="mk-node" x="46.60" y="6.60" width="6.8" height="6.8" rx="1.2"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(31.22 14.68) rotate(-208)"/>
+      <rect class="mk-node" x="16.36" y="21.29" width="6" height="6" rx="1" transform="rotate(45 19.36 24.29)"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(12.41 36.32) rotate(-70)"/>
+      <rect class="mk-node" x="6.60" y="46.60" width="6.8" height="6.8" rx="1.2"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(12.41 63.68) rotate(70)"/>
+      <rect class="mk-node" x="16.36" y="72.71" width="6" height="6" rx="1" transform="rotate(45 19.36 75.71)"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(31.22 85.32) rotate(208)"/>
+      <rect class="mk-node" x="46.60" y="86.60" width="6.8" height="6.8" rx="1.2"/>
+      <path class="mk-arrow" d="M8 0 L-6 -7.5 L-2.5 0 L-6 7.5Z" transform="translate(68.78 85.32) rotate(-28)"/>
+      <rect class="mk-node" x="78.52" y="71.63" width="6" height="6" rx="1" transform="rotate(45 81.52 74.63)"/>
+    </symbol>
+    <symbol id="flag-en" viewBox="0 0 60 30">
+      <clipPath id="flag-en-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+      <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+      <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+      <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#flag-en-t)" stroke="#C8102E" stroke-width="4"/>
+      <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+      <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+    </symbol>
+    <symbol id="flag-ar" viewBox="0 0 30 20">
+      <rect width="30" height="20" fill="#006C35"/>
+      <rect x="7" y="6" width="16" height="2" rx="1" fill="#fff"/><rect x="9" y="9.5" width="12" height="1.2" rx=".6" fill="#fff"/>
+      <rect x="8" y="13" width="14" height="1" fill="#fff"/><rect x="8" y="13" width="1.5" height="2.2" fill="#fff"/><path d="M20 13h3l-1 1 1 1h-3z" fill="#fff"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER: red brand bar + service sub-nav ============ -->
+  <header id="mainNav" class="site-header fixed-top">
+    <div class="brandbar">
+      <div class="container d-flex align-items-center justify-content-between">
+        <a class="brand brand-on-red" href="index.html" aria-label="Wathab Express home">
+          <img src="assets/img/l-2.png" alt="Wathab Express logo" style="max-width: 30%; padding: 20px"  loading="lazy">
+        </a>
+        <nav class="d-none d-xl-block" aria-label="Company">
+          <ul class="brandbar-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#modes">Freight</a></li>
+            <li><a href="index.html#coverage">Coverage</a></li>
+          </ul>
+        </nav>
+        <div class="dropdown lang-switch ms-auto ms-xl-2" data-no-i18n>
+          <button class="lang-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-offset="0,8" aria-expanded="false" aria-label="Language / اللغة" data-lang-current>
+            <svg class="flag" aria-hidden="true"><use href="#flag-en"/></svg><span class="lang-name">English</span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end lang-menu">
+            <li><button class="dropdown-item" type="button" data-lang="en" lang="en"><svg class="flag" aria-hidden="true"><use href="#flag-en"/></svg>English</button></li>
+            <li><button class="dropdown-item" type="button" data-lang="ar" lang="ar" dir="rtl"><svg class="flag" aria-hidden="true"><use href="#flag-ar"/></svg>العربية</button></li>
+          </ul>
+        </div>
+        <button class="menu-btn d-xl-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#navOffcanvas" aria-controls="navOffcanvas" aria-label="Open menu">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <nav class="subnav" aria-label="Shipping services">
+      <div class="container d-flex align-items-center justify-content-between">
+        <ul class="subnav-list">
+          <li class="dropdown">
+            <button class="subnav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-offset="0,8" aria-expanded="false">Ship</button>
+            <div class="dropdown-menu ship-menu">
+              <p class="ship-menu-head">Start shipping</p>
+              <a class="ship-menu-item" href="index.html#rates" data-open-rates>
+                <i class="bi bi-calculator" aria-hidden="true"></i>
+                <span>Rate Calculator</span>
+                <i class="bi bi-chevron-right ms-auto" aria-hidden="true"></i>
+              </a>
+              <a class="ship-menu-item" href="quote.html">
+                <i class="bi bi-cart-plus" aria-hidden="true"></i>
+                <span>Join us</span>
+                <i class="bi bi-chevron-right ms-auto" aria-hidden="true"></i>
+              </a>
+            </div>
+          </li>
+          <li><a class="subnav-link" href="index.html#contact">Customer Service</a></li>
+        </ul>
+        <button type="button" class="subnav-link portal-link" data-bs-toggle="modal" data-bs-target="#loginModal" aria-label="Customer Portal Login"><i class="bi bi-person-circle" aria-hidden="true"></i><span class="d-none d-sm-inline">Customer Portal Login</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="offcanvas offcanvas-end mobile-menu" tabindex="-1" id="navOffcanvas" aria-labelledby="navOffcanvasLabel">
+    <div class="offcanvas-header">
+      <span class="offcanvas-title brand brand-on-red" id="navOffcanvasLabel">
+        <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="brand-word" data-no-i18n>Wathab<small>Express</small></span>
+      </span>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#modes">Freight</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#rates" data-open-rates>Rate Calculator</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#strengths">Why Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#coverage">Coverage</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contact">Customer Service</a></li>
+      </ul>
+      <a class="btn btn-brand w-100 mt-4" href="quote.html"><i class="bi bi-cart-plus me-2" aria-hidden="true"></i>Join us</a>
+      <button type="button" class="btn btn-ghost-light w-100 mt-2" data-bs-toggle="modal" data-bs-target="#loginModal"><i class="bi bi-person-circle me-2" aria-hidden="true"></i>Customer Portal Login</button>
+    </div>
+  </div>
+
+  <main id="main" class="quote-page">
+    <section class="quote-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Get Quote</li>
+          </ol>
+        </nav>
+        <h1 class="quote-title">Get Quote</h1>
+        <p class="quote-lead">Calculate your cost and get a price estimate in five quick steps.</p>
+      </div>
+    </section>
+
+    <section class="quote-main">
+      <div class="container">
+        <div class="quote-card" id="quoteWizard">
+
+    <ol class="wz-steps" aria-label="Quote progress">
+      <li data-step="1" class="active"><button type="button" aria-current="step"><span class="wz-num">1</span><span class="wz-label">From &amp; To</span></button></li>
+      <li data-step="2"><button type="button" disabled><span class="wz-num">2</span><span class="wz-label">Shipment</span></button></li>
+      <li data-step="3"><button type="button" disabled><span class="wz-num">3</span><span class="wz-label">Packaging</span></button></li>
+      <li data-step="4"><button type="button" disabled><span class="wz-num">4</span><span class="wz-label">Payment</span></button></li>
+      <li data-step="5"><button type="button" disabled><span class="wz-num">5</span><span class="wz-label">Date &amp; Rates</span></button></li>
+    </ol>
+
+
+    <form id="wizardForm" class="wz-body" novalidate>
+
+      <!-- STEP 1: From / To -->
+      <fieldset class="wz-pane" data-pane="1">
+        <legend class="visually-hidden">Step 1: From and To addresses</legend>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="addr-card">
+              <h3 class="addr-title"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>From</h3>
+              <div class="row g-3" data-addr="from"></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="addr-card">
+              <h3 class="addr-title"><i class="bi bi-box-arrow-in-down-left" aria-hidden="true"></i>To</h3>
+              <div class="row g-3" data-addr="to"></div>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 2: Shipment details -->
+      <fieldset class="wz-pane" data-pane="2" hidden>
+        <legend class="visually-hidden">Step 2: Shipment details</legend>
+        <div class="route-summary" data-route-summary></div>
+        <h3 class="wz-h">Shipment details</h3>
+        <p class="text-muted-2 mb-3">What are you shipping?</p>
+        <div class="row g-3 mb-4" role="radiogroup" aria-label="Shipment type">
+          <div class="col-sm-6">
+            <input class="btn-check" type="radio" name="shipType" id="typeDocs" value="documents">
+            <label class="type-card" for="typeDocs">
+              <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+              <span><strong>Documents</strong><small>Paper documents with no commercial value.</small></span>
+            </label>
+          </div>
+          <div class="col-sm-6">
+            <input class="btn-check" type="radio" name="shipType" id="typePkg" value="packages" checked>
+            <label class="type-card" for="typePkg">
+              <i class="bi bi-box-seam" aria-hidden="true"></i>
+              <span><strong>Packages</strong><small>Goods, gifts, samples or any item with value.</small></span>
+            </label>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-12">
+            <label for="wzContents" class="form-label">Summarize the contents of your shipment (in English)</label>
+            <textarea class="form-control" id="wzContents" name="contents" rows="2" maxlength="200" required aria-describedby="wzContentsCount"></textarea>
+            <div class="invalid-feedback">Please describe what you are shipping.</div>
+            <div class="form-text text-end" id="wzContentsCount">0 / 200</div>
+          </div>
+          <div class="col-md-6">
+            <label for="wzRef" class="form-label">Shipment reference <span class="text-muted-2">(optional)</span></label>
+            <input type="text" class="form-control" id="wzRef" name="reference" maxlength="35" placeholder="e.g. Order #1042">
+            <div class="form-text">Appears on invoices — max 35 characters.</div>
+          </div>
+          <div class="col-md-6" data-value-group>
+            <label for="wzValue" class="form-label">What is the value of your shipment?</label>
+            <div class="input-group has-validation">
+              <input type="number" class="form-control" id="wzValue" name="value" min="1" step="0.01" inputmode="decimal" required>
+              <span class="input-group-text">AED</span>
+              <div class="invalid-feedback">Enter the declared value (needed for customs).</div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="protect-box">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="wzProtect" name="protect">
+                <label class="form-check-label" for="wzProtect"><strong>Protect your shipment</strong> — cover loss or damage up to the declared value (1% of value, min AED 15).</label>
+              </div>
+            </div>
+            <p class="small text-muted-2 mt-2 mb-0"><i class="bi bi-exclamation-triangle me-1" aria-hidden="true"></i>Some items cannot be shipped (e.g. dangerous goods, cash, weapons). Contact customer service if unsure.</p>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 3: Packaging -->
+      <fieldset class="wz-pane" data-pane="3" hidden>
+        <legend class="visually-hidden">Step 3: Packaging</legend>
+        <div class="route-summary" data-route-summary></div>
+        <div class="d-flex justify-content-between align-items-end mb-3 flex-wrap gap-2">
+          <h3 class="wz-h mb-0">Select packaging</h3>
+          <span class="small text-muted-2">Volumetric weight = L × W × H ÷ 5000</span>
+        </div>
+        <div id="pkgRows" class="pkg-rows"></div>
+        <button type="button" class="btn btn-outline-brand mt-2" id="addPkg"><i class="bi bi-plus-lg me-1" aria-hidden="true"></i>Add another package</button>
+        <div class="pkg-totals" aria-live="polite">
+          <div><span>Total packages</span><strong id="totPkgs">1</strong></div>
+          <div><span>Total weight</span><strong id="totWeight">0 kg</strong></div>
+          <div><span>Chargeable weight</span><strong id="totCharge">0 kg</strong></div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 4: Payment -->
+      <fieldset class="wz-pane" data-pane="4" hidden>
+        <legend class="visually-hidden">Step 4: Payment</legend>
+        <h3 class="wz-h">How will you pay?</h3>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="wzPay" class="form-label">Payment method</label>
+            <select class="form-select" id="wzPay" name="payment" required>
+              <option value="" selected disabled>Choose…</option>
+              <option value="card">Credit / Debit Card</option>
+              <option value="cash">Cash on Pickup</option>
+              <option value="account">Business Account (Invoice)</option>
+              <option value="transfer">Bank Transfer</option>
+            </select>
+            <div class="invalid-feedback">Please choose a payment method.</div>
+          </div>
+          <div class="col-md-6" id="accountGroup" hidden>
+            <label for="wzAccount" class="form-label">Account number</label>
+            <input type="text" class="form-control" id="wzAccount" name="account" inputmode="numeric" pattern="[0-9A-Za-z\-]{4,20}">
+            <div class="invalid-feedback">Enter your Wathab account number.</div>
+          </div>
+          <div class="col-12">
+            <p class="pay-note"><i class="bi bi-shield-lock me-2" aria-hidden="true"></i>Card details are collected securely before your shipment is processed — never on this form.</p>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- STEP 5: Date & rates -->
+      <fieldset class="wz-pane" data-pane="5" hidden>
+        <legend class="visually-hidden">Step 5: Ship date and rates</legend>
+        <h3 class="wz-h">I'm sending my shipment on</h3>
+        <div class="date-strip" id="dateStrip" role="radiogroup" aria-label="Ship date"></div>
+        <div class="more-date" id="moreDateWrap" hidden>
+          <label for="moreDate" class="form-label small mb-1">Pick another date</label>
+          <input type="date" class="form-control" id="moreDate">
+        </div>
+
+        <div class="rates">
+          <div class="rates-head" aria-hidden="true">
+            <span><i class="bi bi-calendar-check" aria-hidden="true"></i>Delivery Date</span>
+            <span><i class="bi bi-clock" aria-hidden="true"></i>Delivered By</span>
+            <span><i class="bi bi-cash-stack" aria-hidden="true"></i>Estimated Price</span>
+            <span></span>
+          </div>
+          <div id="rateList"></div>
+        </div>
+        <p class="small text-muted-2 mt-3 mb-0">Estimates include fuel surcharge and 5% VAT. Final price is confirmed at pickup after weighing.</p>
+      </fieldset>
+
+      <!-- DONE -->
+      <div class="wz-pane wz-done" data-pane="6" hidden>
+        <div class="done-icon"><i class="bi bi-check-lg" aria-hidden="true"></i></div>
+        <h3 class="h4">Quote request received</h3>
+        <p class="text-muted-2">Reference <strong id="doneRef"></strong> — our team will confirm your booking and pickup shortly.</p>
+        <div class="done-summary" id="doneSummary"></div>
+      </div>
+    </form>
+
+
+    <div class="wz-footer">
+      <button type="button" class="btn btn-outline-brand" id="wzBack" hidden><i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back</button>
+      <span class="wz-count small text-muted-2" id="wzCount">Step 1 of 5</span>
+      <button type="button" class="btn btn-brand ms-auto" id="wzNext">Next<i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></button>
+      <button type="button" class="btn btn-outline-brand ms-auto" id="wzNew" hidden><i class="bi bi-arrow-repeat me-1" aria-hidden="true"></i>New quote</button>
+      <a class="btn btn-brand" id="wzClose" href="index.html" hidden>Back to home</a>
+    </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4">
+          <a class="brand mb-3 d-inline-flex" href="index.html" aria-label="Wathab Express home">
+           <img src="assets/img/l-2.png" alt="Wathab Express logo" style="max-width: 50%;"  loading="lazy">
+          </a>
+          <p class="footer-note">We connect you to the world — express, freight and fulfilment across the UAE, GCC, Sudan and worldwide.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h2 class="footer-head">Company</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#strengths">Why Us</a></li>
+            <li><a href="index.html#coverage">Coverage</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-head">Services</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Express Delivery</a></li>
+            <li><a href="index.html#modes">Sea &amp; Road Freight</a></li>
+            <li><a href="index.html#services">E-Commerce &amp; 3PL</a></li>
+            <li><a href="index.html#services">Cold Chain</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <h2 class="footer-head">Follow</h2>
+          <!-- TODO: link to real social profiles -->
+          <div class="d-flex gap-2">
+            <a class="social" href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a class="social" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a class="social" href="#" aria-label="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="chain-strip footer-chain" aria-hidden="true"></div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Wathab Express Shipping Co. L.L.C. All rights reserved.</span>
+        <a href="index.html" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CUSTOMER PORTAL LOGIN ============ -->
+  <div class="modal fade login-modal" id="loginModal" tabindex="-1" aria-labelledby="loginTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down">
+      <div class="modal-content">
+        <div class="login-grid">
+          <aside class="login-aside" aria-hidden="true">
+            <img class="login-mark" src="assets/img/l-2.png" alt="" loading="lazy">
+            <p class="login-aside-title">Customer Portal</p>
+            <ul class="login-perks">
+              <li><i class="bi bi-box-seam"></i>Create &amp; manage shipments</li>
+              <li><i class="bi bi-geo-alt"></i>Track every parcel in one place</li>
+              <li><i class="bi bi-receipt"></i>Download invoices &amp; statements</li>
+              <li><i class="bi bi-plug"></i>API keys for your e-commerce store</li>
+            </ul>
+            <div class="chain-strip login-chain"></div>
+          </aside>
+
+          <div class="login-main">
+            <button type="button" class="btn-close login-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+            <!-- Sign in view -->
+            <section class="login-view" data-view="signin">
+              <h2 class="h4 mb-1" id="loginTitle">Sign in</h2>
+              <p class="text-muted-2 mb-4">Welcome back to Wathab Express.</p>
+
+              <div class="login-alert" id="loginAlert" role="alert" hidden></div>
+
+              <form id="loginForm" novalidate>
+                <div class="mb-3">
+                  <label for="loginUser" class="form-label">Email or account number</label>
+                  <div class="input-icon">
+                    <i class="bi bi-person" aria-hidden="true"></i>
+                    <input type="text" class="form-control" id="loginUser" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+                    <div class="invalid-feedback">Enter your email or account number.</div>
+                  </div>
+                </div>
+                <div class="mb-2">
+                  <div class="d-flex justify-content-between align-items-baseline">
+                    <label for="loginPass" class="form-label">Password</label>
+                    <button type="button" class="link-btn" data-goto-view="forgot">Forgot password?</button>
+                  </div>
+                  <div class="input-icon">
+                    <i class="bi bi-lock" aria-hidden="true"></i>
+                    <input type="password" class="form-control" id="loginPass" name="password" autocomplete="current-password" minlength="6" required aria-describedby="capsWarn">
+                    <button type="button" class="pass-toggle" id="passToggle" aria-label="Show password" aria-pressed="false"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <div class="invalid-feedback">Password must be at least 6 characters.</div>
+                  </div>
+                  <div class="caps-warn" id="capsWarn" hidden><i class="bi bi-capslock-fill me-1" aria-hidden="true"></i>Caps Lock is on</div>
+                </div>
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="loginRemember" name="remember">
+                  <label class="form-check-label" for="loginRemember">Keep me signed in</label>
+                </div>
+                <button type="submit" class="btn btn-brand w-100" id="loginBtn">
+                  <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
+                  <span class="btn-label">Sign in</span>
+                </button>
+              </form>
+
+              <p class="login-foot">New to Wathab Express? <a href="index.html#contact" data-bs-dismiss="modal">Open a business account</a></p>
+            </section>
+
+            <!-- Forgot password view -->
+            <section class="login-view" data-view="forgot" hidden>
+              <button type="button" class="link-btn mb-3" data-goto-view="signin"><i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to sign in</button>
+              <h2 class="h4 mb-1">Reset your password</h2>
+              <p class="text-muted-2 mb-4">Enter the email linked to your account and we’ll send you a reset link.</p>
+              <form id="forgotForm" novalidate>
+                <div class="mb-4">
+                  <label for="forgotEmail" class="form-label">Email</label>
+                  <div class="input-icon">
+                    <i class="bi bi-envelope" aria-hidden="true"></i>
+                    <input type="email" class="form-control" id="forgotEmail" name="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Enter a valid email address.</div>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-brand w-100" id="forgotBtn">
+                  <span class="spinner-border spinner-border-sm me-2 d-none" role="status" aria-hidden="true"></span>
+                  <span class="btn-label">Send reset link</span>
+                </button>
+              </form>
+            </section>
+
+            <!-- Reset sent view -->
+            <section class="login-view text-center" data-view="sent" hidden>
+              <div class="sent-icon"><i class="bi bi-envelope-check" aria-hidden="true"></i></div>
+              <h2 class="h4 mb-2">Check your inbox</h2>
+              <p class="text-muted-2 mb-4">If an account exists for <strong id="sentEmail"></strong>, you’ll receive a reset link shortly.</p>
+              <button type="button" class="btn btn-outline-brand w-100" data-goto-view="signin">Back to sign in</button>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="siteToast" class="toast align-items-center border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body"></div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/shipping.js?v=4"></script>
+  <script src="assets/js/quote.js?v=1"></script>
+  <script src="assets/js/portal.js?v=3"></script>
+</body>
+</html>
